@@ -1,0 +1,21 @@
+* text=auto
+
+# Python
+*.py text diff=python
+*.pyw text
+*.ipynb text
+
+# Config
+*.yaml text
+*.yml text
+*.cfg text
+*.txt text
+*.md text
+*.json text
+
+# Shell
+*.sh text eol=lf
+
+# Batch
+*.bat text eol=crlf
+*.cmd text eol=crlf

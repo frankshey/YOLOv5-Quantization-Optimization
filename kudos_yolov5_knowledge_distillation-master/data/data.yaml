@@ -1,0 +1,11 @@
+
+path: ../datasets/goalball-labelimg
+test: test/images
+train: train/images
+val: valid/images
+
+
+names:
+  0: ball
+  1: goal
+  2: foot
