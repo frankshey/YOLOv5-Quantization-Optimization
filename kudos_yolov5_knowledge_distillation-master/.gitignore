@@ -24,7 +24,6 @@
 !cfg/yolov3*.cfg
 
 storage.googleapis.com
-runs/*
 data/*
 data/images/*
 !data/*.yaml
@@ -36,6 +35,12 @@ data/images/*
 !data/*.sh
 
 results*.csv
+
+# 保留训练结果（毕业设计需要）
+!runs/train/
+!runs/train/**
+!runs/val/
+!runs/val/**
 
 # Datasets -------------------------------------------------------------------------------------------------------------
 coco/
@@ -51,10 +56,10 @@ VOC/
 *.weights
 # *.pt
 *.pb
-*.onnx
+# *.onnx
 *.engine
 *.mlmodel
-*.torchscript
+# *.torchscript
 # *.tflite
 # *.h5
 *_saved_model/

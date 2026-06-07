@@ -254,3 +254,34 @@ com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
 fabric.properties
+
+# 恢复需要上传的训练结果和权重文件
+!runs/train/
+!runs/val/
+!runs/train/**/weights/*.pt
+!runs/train/**/weights/*.pb
+!runs/train/**/weights/*.onnx
+!runs/train/**/weights/*.torchscript
+!runs/train/**/weights/*.engine
+!runs/train/**/weights/*_saved_model/
+!weights/*.pt
+!weights/*.pb
+!weights/*.onnx
+!weights/*.torchscript
+!weights/*_saved_model/
+!best_int8_real.onnx
+
+# 毕业设计实验训练结果和权重文件（需上传 GitHub）
+!runs/train/
+!runs/val/
+!runs/train/**/weights/*.pt
+!runs/train/**/weights/*.pb
+!runs/train/**/weights/*.onnx
+!runs/train/**/weights/*.torchscript
+!runs/train/**/weights/*_saved_model/
+!weights/*.pt
+!weights/*.pb
+!weights/*.onnx
+!weights/*.torchscript
+!weights/*_saved_model/
+!best_int8_real.onnx

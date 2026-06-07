@@ -22,13 +22,33 @@ datasets/coco128/
 *_saved_model/
 *_web_model/
 *_openvino_model/
-*_paddle_model/
+*_paddle_model*
+
+# yolov5v70_code 的权重文件需要上传 (在全局排除后恢复)
+!yolov5v70_code/yolov5/weights/*.pt
+!yolov5v70_code/yolov5/weights/*.pb
+!yolov5v70_code/yolov5/weights/*.onnx
+!yolov5v70_code/yolov5/weights/*.torchscript
+!yolov5v70_code/yolov5/weights/*_saved_model/
+!yolov5v70_code/yolov5/best_int8_real.onnx
 
 # ======================================================
 # Training outputs
 # ======================================================
 runs/
-results*.csv
+
+# 恢复 yolov5v70_code 下的训练结果（毕业设计实验结果）
+!yolov5v70_code/yolov5/runs/
+# 恢复 kudos 项目下的训练结果（知识蒸馏实验结果）
+!kudos_yolov5_knowledge_distillation-master/runs/
+# 恢复 kudos 下 pretrained 权重
+!kudos_yolov5_knowledge_distillation-master/**/*.pt
+!kudos_yolov5_knowledge_distillation-master/**/*.onnx
+!kudos_yolov5_knowledge_distillation-master/**/*.torchscript
+# 恢复 PyQt5 下的部署权重
+!PyQt5-YOLOv5-yolov5_v6.1/**/*.pt
+!PyQt5-YOLOv5-yolov5_v6.1/**/*.onnx
+!PyQt5-YOLOv5-yolov5_v6.1/**/*.torchscript
 
 # ======================================================
 # Python
